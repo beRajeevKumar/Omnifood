@@ -1,0 +1,27 @@
+# Omnifood
+
+Landing page for **Omnifood**, an AI-powered food subscription that delivers a healthy meal to your door every single day of the year.
+
+Users tell the app what they like and dislike, the AI builds a personal weekly meal plan, and partner restaurants cook and deliver every meal. This repo is the marketing website for that idea: a single, fully responsive page that explains the service and gets visitors to sign up for a free first meal.
+
+## What's on the page
+
+| Section | What it shows |
+| --- | --- |
+| Hero | Headline, call to action and social proof (250,000+ meals delivered) |
+| As featured in | Press logos (TechCrunch, Forbes, Business Insider, The New York Times, USA Today) |
+| How it works | The 3 steps: pick your tastes, approve your weekly plan, receive your meals |
+| Meals | Sample meals with calories, NutriScore and ratings, plus the diets Omnifood works with |
+| Testimonials | Customer reviews and a photo gallery |
+| Pricing | Two plans: **Starter** ($399) and **Complete** ($649) |
+| Sign up | "Get your first meal for free" form |
+| Footer | Logo, social links and site navigation |
+
+## Features
+
+- Fully responsive layout, from large desktops down to small phones
+- Mobile navigation menu that opens and closes with a button
+- Smooth scrolling when you click a link in the navigation
+- Sticky navigation bar that appears once you scroll past the hero section
+- Footer year that updates itself
+- Sign-up form with required fields and a "where did you hear from us?" dropdown
