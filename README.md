@@ -58,3 +58,36 @@ Omnifood/
 ├── content.md            Copy and brand brief used to write the page
 └── manifest.webmanifest  Web app manifest with the app icons
 ```
+
+## Run it locally
+
+There is nothing to install. Clone the repo and open the page:
+
+```bash
+git clone https://github.com/beRajeevKumar/Omnifood.git
+cd Omnifood
+open index.html
+```
+
+Or serve it with a small local server, which behaves more like a real website:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit <http://localhost:8000>.
+
+The fonts, icons and smooth-scroll polyfill load from the internet (Google Fonts and unpkg), so you need to be online to see the page exactly as designed.
+
+## Notes
+
+- The sign-up form has the `netlify` attribute, so it is ready for [Netlify Forms](https://docs.netlify.com/forms/setup/). On its own it does not send the data anywhere.
+- `content.md` holds the original copy and brand brief, handy if you want to change the text.
+
+## Credits
+
+Built while learning front-end development, following Jonas Schmedtmann's HTML and CSS course. The Omnifood idea, brand brief and design come from that course.
+
+## Author
+
+[Rajeev Kumar](https://github.com/beRajeevKumar)
