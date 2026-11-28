@@ -25,3 +25,36 @@ Users tell the app what they like and dislike, the AI builds a personal weekly m
 - Sticky navigation bar that appears once you scroll past the hero section
 - Footer year that updates itself
 - Sign-up form with required fields and a "where did you hear from us?" dropdown
+
+## Tech stack
+
+No framework and no build step. It is plain front-end code:
+
+- **HTML5** with semantic tags (`header`, `nav`, `main`, `section`, `figure`, `footer`)
+- **CSS3** with Flexbox and CSS Grid, split into three files: general rules, page styles and media queries
+- **Vanilla JavaScript** for the mobile menu, smooth scrolling, sticky navigation and the footer year
+- [Rubik](https://fonts.google.com/specimen/Rubik) font from Google Fonts
+- [Ionicons](https://ionic.io/ionicons) for the icons
+- [smoothscroll-polyfill](https://github.com/iamdustan/smoothscroll) so smooth scrolling also works in older Safari
+
+Brand color: `#e67e22`
+
+## Responsive design
+
+The layout is written for desktop first and adapts with `max-width` media queries at 84em, 75em, 59em, 44em and 34em (see `css/queries.css`).
+
+## Project structure
+
+```
+Omnifood/
+├── index.html            The whole page
+├── css/
+│   ├── general.css       Design notes, reset, grid, headings, buttons, shared helpers
+│   ├── style.css         Styles for each section of the page
+│   └── queries.css       Media queries for tablets and phones
+├── js/
+│   └── script.js         Mobile nav, smooth scroll, sticky nav, footer year
+├── img/                  Logo, favicons, hero, meals, customers, gallery, app screens
+├── content.md            Copy and brand brief used to write the page
+└── manifest.webmanifest  Web app manifest with the app icons
+```
