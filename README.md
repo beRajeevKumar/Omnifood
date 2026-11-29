@@ -4,6 +4,16 @@ Landing page for **Omnifood**, an AI-powered food subscription that delivers a h
 
 Users tell the app what they like and dislike, the AI builds a personal weekly meal plan, and partner restaurants cook and deliver every meal. This repo is the marketing website for that idea: a single, fully responsive page that explains the service and gets visitors to sign up for a free first meal.
 
+## Preview
+
+On a desktop:
+
+![Omnifood hero section on a desktop screen](docs/screenshot-desktop.png)
+
+On a phone, where the navigation turns into a menu button:
+
+<img src="docs/screenshot-mobile.png" alt="Omnifood hero section on a phone screen" width="260">
+
 ## What's on the page
 
 | Section | What it shows |
@@ -55,7 +65,9 @@ Omnifood/
 ├── js/
 │   └── script.js         Mobile nav, smooth scroll, sticky nav, footer year
 ├── img/                  Logo, favicons, hero, meals, customers, gallery, app screens
+├── docs/                 Screenshots shown in this README
 ├── content.md            Copy and brand brief used to write the page
+├── .gitignore            Files git should skip (system files, editor settings, .env)
 └── manifest.webmanifest  Web app manifest with the app icons
 ```
 
