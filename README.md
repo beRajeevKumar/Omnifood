@@ -53,6 +53,37 @@ Brand color: `#e67e22`
 
 The layout is written for desktop first and adapts with `max-width` media queries at 84em, 75em, 59em, 44em and 34em (see `css/queries.css`).
 
+## Design notes
+
+The design rules are written as a comment at the top of `css/general.css`. Here is the short version.
+
+**Colors**
+
+| Role | Values |
+| --- | --- |
+| Primary | `#e67e22` |
+| Tints | `#fdf2e9`, `#fae5d3`, `#eb984e` |
+| Shades | `#cf711f`, `#45260a` |
+| Greys | `#888`, `#767676`, `#6f6f6f`, `#555`, `#333` |
+
+`#767676` is the lightest grey used on white, and `#6f6f6f` the lightest used on the `#fdf2e9` tint, so the text stays readable.
+
+**Typography**
+
+- Font: Rubik, in weights 400, 500, 600 and 700
+- Font sizes (px): 10, 12, 14, 16, 18, 20, 24, 30, 36, 44, 52, 62, 74, 86, 98
+- Paragraph line height: 1.6
+
+**Spacing and shape**
+
+- Spacing scale (px): 2, 4, 8, 12, 16, 24, 32, 48, 64, 80, 96, 128
+- Border radius: 9px by default, 11px for the meal cards
+- One soft shadow, used on the meal cards: `0 2.4rem 4.8rem rgba(0, 0, 0, 0.075)`
+
+**Units**
+
+The root font size is set to 62.5%, so `1rem` equals 10px. That makes the sizes easy to calculate, and they still grow if a user raises the font size in their browser. The page content is capped at `120rem` (1200px) wide.
+
 ## Project structure
 
 ```
