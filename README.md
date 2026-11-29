@@ -34,6 +34,7 @@ On a phone, where the navigation turns into a menu button:
 - Smooth scrolling when you click a link in the navigation
 - Sticky navigation bar that appears once you scroll past the hero section
 - Footer year that updates itself
+- Images below the fold load lazily as you scroll, and each one has its size set so the page does not jump while they load
 - Sign-up form with required fields and a "where did you hear from us?" dropdown
 
 ## Tech stack
@@ -133,9 +134,6 @@ This is a front-end practice project, so a few things are still unfinished. Noth
 
 - **Placeholder links.** 17 links point to `#` and go nowhere yet: the "See all recipes" link, both "Start eating well" plan buttons, the three social icons and the 11 footer links.
 - **Sign-up form.** It has no backend. The "Sign up now" button needs Netlify Forms or an API endpoint to store the sign-ups.
-- **Leftover practice code.** `js/script.js` still has five `console.log` calls and a practice variable at the top that the page does not need.
-- **Unused image.** `img/hero.png` is about 2 MB and nothing uses it. The page loads `hero.webp` and `hero-min.png` instead.
-- **Image loading.** The page has 35 images and none of them use `loading="lazy"`, so everything below the fold loads straight away.
 - **License.** There is no license file yet. Pick one before sharing the code publicly.
 
 ## Credits
