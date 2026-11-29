@@ -1,0 +1,15 @@
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Dependencies and logs (in case a build tool is added later)
+node_modules/
+*.log
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
