@@ -244,6 +244,7 @@
 
 .step-img {
   width: 35%;
+  height: auto;
   /* z-index: 10; */
 }
 
@@ -326,6 +327,7 @@
 
 .meal-img {
   width: 100%;
+  height: auto;
 }
 
 .all-recipes {
@@ -357,6 +359,7 @@
 
 .testimonial-img {
   width: 6.4rem;
+  height: auto;
   border-radius: 50%;
   margin-bottom: 1.2rem;
 }
@@ -386,6 +389,7 @@
 .gallery-item img {
   display: block;
   width: 100%;
+  height: auto;
   transition: all 0.4s;
 }
 
