@@ -127,6 +127,17 @@ The fonts, icons and smooth-scroll polyfill load from the internet (Google Fonts
 - The sign-up form has the `netlify` attribute, so it is ready for [Netlify Forms](https://docs.netlify.com/forms/setup/). On its own it does not send the data anywhere.
 - `content.md` holds the original copy and brand brief, handy if you want to change the text.
 
+## Known limitations and ideas
+
+This is a front-end practice project, so a few things are still unfinished. Nothing here is broken, but these are good next steps:
+
+- **Placeholder links.** 17 links point to `#` and go nowhere yet: the "See all recipes" link, both "Start eating well" plan buttons, the three social icons and the 11 footer links.
+- **Sign-up form.** It has no backend. The "Sign up now" button needs Netlify Forms or an API endpoint to store the sign-ups.
+- **Leftover practice code.** `js/script.js` still has five `console.log` calls and a practice variable at the top that the page does not need.
+- **Unused image.** `img/hero.png` is about 2 MB and nothing uses it. The page loads `hero.webp` and `hero-min.png` instead.
+- **Image loading.** The page has 35 images and none of them use `loading="lazy"`, so everything below the fold loads straight away.
+- **License.** There is no license file yet. Pick one before sharing the code publicly.
+
 ## Credits
 
 Built while learning front-end development, following Jonas Schmedtmann's HTML and CSS course. The Omnifood idea, brand brief and design come from that course.
