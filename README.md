@@ -100,6 +100,7 @@ Omnifood/
 ├── docs/                 Screenshots shown in this README
 ├── content.md            Copy and brand brief used to write the page
 ├── .gitignore            Files git should skip (system files, editor settings, .env)
+├── LICENSE               MIT license for the code
 └── manifest.webmanifest  Web app manifest with the app icons
 ```
 
