@@ -135,7 +135,6 @@ This is a front-end practice project, so a few things are still unfinished. Noth
 
 - **Placeholder links.** 17 links point to `#` and go nowhere yet: the "See all recipes" link, both "Start eating well" plan buttons, the three social icons and the 11 footer links.
 - **Sign-up form.** It has no backend. The "Sign up now" button needs Netlify Forms or an API endpoint to store the sign-ups.
-- **License.** There is no license file yet. Pick one before sharing the code publicly.
 
 ## Credits
 
