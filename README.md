@@ -140,6 +140,12 @@ This is a front-end practice project, so a few things are still unfinished. Noth
 
 Built while learning front-end development, following Jonas Schmedtmann's HTML and CSS course. The Omnifood idea, brand brief and design come from that course.
 
+## License
+
+The source code is released under the [MIT License](LICENSE). You can use it, copy it and change it, as long as you keep the copyright notice.
+
+The license covers the code only. The Omnifood brand, text and images come from the course (see Credits above) and may have their own terms.
+
 ## Author
 
 [Rajeev Kumar](https://github.com/beRajeevKumar)
